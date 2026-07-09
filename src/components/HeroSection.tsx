@@ -136,7 +136,7 @@ const HeroSection = () => {
           <div className="w-full max-w-7xl px-6 md:px-10">
             <FadeIn delay={0.3} y={20}>
               <p className="mb-4 text-[10px] sm:text-xs font-medium uppercase tracking-[0.35em] text-white/60">
-                Portfolyo · 2026
+                AY AI Creative Studio
               </p>
             </FadeIn>
 
@@ -151,7 +151,13 @@ const HeroSection = () => {
 
             <FadeIn delay={0.85} y={20}>
               <p className="mt-5 md:mt-7 text-[10px] sm:text-xs md:text-sm font-medium uppercase tracking-[0.3em] text-white/75">
-                Web Tasarım · Yapay Zeka Entegrasyonu · Marka Görselleri
+                Markalar İçin Görsel Dünyalar Tasarlıyoruz
+              </p>
+            </FadeIn>
+
+            <FadeIn delay={1.0} y={20}>
+              <p className="mt-4 max-w-xl text-xs sm:text-sm md:text-base font-light text-white/60">
+                AI destekli premium kreatif prodüksiyon — ürün görselleştirme, kampanya tasarımı ve marka hikayesi anlatımı.
               </p>
             </FadeIn>
           </div>

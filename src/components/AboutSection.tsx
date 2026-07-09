@@ -3,7 +3,7 @@ import ContactButton from './ContactButton';
 import AnimatedText from './AnimatedText';
 
 const ABOUT_TEXT =
-  "Sektöre özel, yapay zeka destekli web siteleri ve dijital sistemler tasarlıyorum — randevu/rezervasyon sistemlerinden marka görseli ve video üretimine kadar. Yapay Zeka Kullanımı ve Prompt Uzmanlığı sertifikalıyım. Fikirleri sade, etkileyici dijital deneyimlere dönüştürüyorum. Birlikte harika bir şey inşa edelim!";
+  "AI-native bir yaratıcı üretim yaklaşımıyla çalışıyorum: her marka için butik stüdyo hassasiyetinde, kişiye özel görsel dünyalar kuruyorum. Sektöre özel, yapay zeka destekli web siteleri ve dijital sistemler de tasarlıyorum — randevu sistemlerinden marka görseline kadar. Yapay Zeka Kullanımı ve Prompt Uzmanlığı sertifikalıyım. Süreç boyunca tek muhatabınız benim — ajans kalabalığı olmadan, doğrudan iletişim ve hızlı teslimat.";
 
 const AboutSection = () => {
   return (
@@ -99,7 +99,11 @@ const AboutSection = () => {
                       <div className="flex flex-col gap-5 sm:gap-6">
                         {[
                           {
-                            label: 'Uzmanlık',
+                            label: 'Uzmanlık Alanları',
+                            items: ['Moda', 'Aksesuar', 'Güzellik', 'İç Mekan', 'Gastronomi', 'Otomotiv', 'Yaşam'],
+                          },
+                          {
+                            label: 'Hizmetler',
                             items: ['Web Tasarım', 'Randevu & Rezervasyon Sistemleri', 'Yapay Zeka Entegrasyonu', 'Marka Görseli & Video Üretimi'],
                           },
                           {

@@ -7,6 +7,7 @@ interface ProjectData {
   number: string;
   category: string;
   name: string;
+  description: string;
   liveUrl: string;
   col1Image1: string;
   col1Image2: string;
@@ -18,6 +19,7 @@ const PROJECTS: ProjectData[] = [
     number: '01',
     category: 'Sağlık · Randevu Sistemi',
     name: 'AY Göz Sağlığı — Klinik Sistemi',
+    description: 'Çok sektörlü klinik randevu demo sitesi.',
     liveUrl: 'https://ay-klinik-demo.vercel.app',
     col1Image1: '/ay-klinik-demo.jpg',
     col1Image2: '/ay-klinik-demo.jpg',
@@ -27,6 +29,7 @@ const PROJECTS: ProjectData[] = [
     number: '02',
     category: 'Sağlık · Tanıtım Sitesi',
     name: 'AY Göz Sağlığı ve Cerrahisi',
+    description: 'KVKK uyumlu klinik rezervasyon şablonu.',
     liveUrl: 'https://vista-goz-web.vercel.app',
     col1Image1: '/ay-goz-sagligi.jpg',
     col1Image2: '/ay-goz-sagligi.jpg',
@@ -36,6 +39,7 @@ const PROJECTS: ProjectData[] = [
     number: '03',
     category: 'SaaS · Yapay Zeka',
     name: 'AY Content Director',
+    description: 'Sağlayıcıdan bağımsız AI içerik yönetim uygulaması.',
     liveUrl: 'https://ay-content-director.vercel.app',
     col1Image1: '/ay-brand-director.jpg',
     col1Image2: '/ay-brand-director.jpg',
@@ -45,10 +49,21 @@ const PROJECTS: ProjectData[] = [
     number: '04',
     category: 'Restoran · Çok Dilli',
     name: 'AY Coffee House',
+    description: 'Üç dilli, tam duyarlı kahve dükkânı sitesi.',
     liveUrl: 'https://ay-coffee-house.vercel.app',
     col1Image1: '/ay-coffee-house.jpg',
     col1Image2: '/ay-coffee-house.jpg',
     col2Image: '/ay-coffee-house.jpg',
+  },
+  {
+    number: '05',
+    category: 'Restoran · Portfolyo',
+    name: 'AY Liman',
+    description: 'Ege kıyısında kurgusal restoran portfolyosu.',
+    liveUrl: '#',
+    col1Image1: '/ay-liman.jpg',
+    col1Image2: '/ay-liman.jpg',
+    col2Image: '/ay-liman.jpg',
   },
 ];
 
@@ -106,12 +121,20 @@ const ProjectCard = ({ project, index, total, containerRef }: ProjectCardProps) 
                         >
                           {project.name}
                         </h3>
+                        <p
+                          className="font-light normal-case text-[#D7E2EA]/50 leading-snug max-w-md"
+                          style={{ fontSize: 'clamp(0.75rem, 1.3vw, 1rem)' }}
+                        >
+                          {project.description}
+                        </p>
                       </div>
                     </div>
 
-                    <div className="shrink-0 self-start sm:self-auto pt-1 sm:pt-2 md:pt-3 w-full sm:w-auto">
-                      <LiveProjectButton href={project.liveUrl} className="w-full sm:w-auto" />
-                    </div>
+                    {project.liveUrl !== '#' && (
+                      <div className="shrink-0 self-start sm:self-auto pt-1 sm:pt-2 md:pt-3 w-full sm:w-auto">
+                        <LiveProjectButton href={project.liveUrl} className="w-full sm:w-auto" />
+                      </div>
+                    )}
                   </div>
 
         {/* Bottom row: two-column image grid */}

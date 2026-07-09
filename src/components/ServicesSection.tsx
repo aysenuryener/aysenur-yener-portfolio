@@ -22,17 +22,31 @@ const SERVICES = [
   },
   {
     number: '04',
-    title: 'Marka Görseli & Video Üretimi',
+    title: 'Ürün Görselleştirme',
     description:
-      'Markalar için yapay zeka destekli görsel ve video içerikleri üretiyorum — sosyal medya, tanıtım ve reklam materyalleri dahil.',
+      'Fiziksel çekim gerektirmeden premium kalitede, sonsuz varyasyonlu ürün görselleri üretiyorum.',
   },
   {
     number: '05',
+    title: 'Kampanya Tasarımı',
+    description:
+      'Uçtan uca kreatif konsept ve görsel kampanya üretimi — markanız için bütünlüklü bir görsel dil kuruyorum.',
+  },
+  {
+    number: '06',
+    title: 'Marka Hikayesi Anlatımı',
+    description:
+      'Markanızın duygusal dilini görsel anlatıya, sosyal medya ve reklam içeriklerine dönüştürüyorum.',
+  },
+  {
+    number: '07',
     title: 'Sektöre Özel Site Geliştirme',
     description:
       'Her sektörün kendi diline ve ihtiyacına uygun, özelleştirilebilir web sistemleri geliştiriyorum — sıfırdan tasarım yerine hızlı, sağlam ve ölçeklenebilir bir temel sunuyorum.',
   },
 ];
+
+const SUREC = ['Keşif', 'Konsept', 'Üretim', 'Revizyon', 'Teslimat'];
 
 const ServicesSection = () => {
   return (
@@ -89,6 +103,23 @@ const ServicesSection = () => {
             </div>
           </FadeIn>
         ))}
+      </div>
+
+      <div className="mx-auto max-w-5xl mt-16 sm:mt-20 md:mt-24">
+        <FadeIn y={30}>
+          <p className="text-xs uppercase tracking-widest text-[#0C0C0C]/40 mb-8">Süreç</p>
+        </FadeIn>
+        <div className="flex flex-wrap gap-y-6">
+          {SUREC.map((adim, i) => (
+            <FadeIn key={adim} delay={i * 0.08} className="flex items-center">
+              <div className="flex items-center gap-3 pr-6">
+                <span className="font-black text-[#0C0C0C]/30 text-lg">{String(i + 1).padStart(2, '0')}</span>
+                <span className="text-[#0C0C0C]/70 uppercase tracking-wide text-sm">{adim}</span>
+              </div>
+              {i < SUREC.length - 1 && <span className="hidden sm:block h-px w-8 bg-[#0C0C0C]/20 mr-6" />}
+            </FadeIn>
+          ))}
+        </div>
       </div>
     </section>
   );

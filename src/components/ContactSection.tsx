@@ -1,4 +1,4 @@
-import { Mail, MessageCircle, ArrowUpRight } from 'lucide-react';
+import { Mail, MessageCircle, Instagram, ArrowUpRight } from 'lucide-react';
 import FadeIn from './FadeIn';
 
 interface ContactMethod {
@@ -21,6 +21,12 @@ const CONTACT_METHODS: ContactMethod[] = [
     value: '+90 505 234 66 74',
     // wa.me requires digits only — no +, no spaces, no hyphens
     href: 'https://wa.me/905052346674',
+  },
+  {
+    icon: Instagram,
+    label: 'Instagram',
+    value: '@aysenryenr.aistudio',
+    href: 'https://instagram.com/aysenryenr.aistudio',
   },
 ];
 
@@ -50,7 +56,7 @@ const ContactSection = () => {
       </FadeIn>
 
       {/* Contact cards */}
-          <div className="mx-auto grid max-w-2xl grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5 md:gap-6">
+          <div className="mx-auto grid max-w-3xl grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 sm:gap-5 md:gap-6">
         {CONTACT_METHODS.map((method, i) => {
           const Icon = method.icon;
           const isExternal = method.href.startsWith('http');
@@ -105,7 +111,7 @@ const ContactSection = () => {
             className="font-light uppercase tracking-widest text-[#D7E2EA]/50"
             style={{ fontSize: 'clamp(0.7rem, 1.1vw, 0.9rem)' }}
           >
-            © 2026 Ayşenur Yener
+            © 2026 AY AI Creative Studio
           </span>
           <span
             className="font-light uppercase tracking-widest text-[#D7E2EA]/50"
