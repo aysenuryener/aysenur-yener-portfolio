@@ -1,80 +1,58 @@
-# Harsh Goyal — Developer & Designer Portfolio
+# Ayşenur Yener — AY AI Creative Studio Portfolyo
 
-A dark-themed personal portfolio for **Harsh Goyal** — Computer Science graduate from NSUT, currently a Content R&D Trainee at PhysicsWallah. Focused on UI/UX, front-end development, and GenAI integration.
+Ayşenur Yener'in kişisel portfolyo sitesi — web tasarım, yapay zeka entegrasyonu ve marka görseli/video üretimi.
 
-Built with **React + TypeScript + Vite + Tailwind CSS + Framer Motion**. Designed for one-click deployment on **Vercel**.
+**React + TypeScript + Vite + Tailwind CSS + Framer Motion** ile geliştirildi, **Vercel**'de yayında.
 
 ## Stack
 
 - React 18 / TypeScript
 - Vite (build tool)
-- Tailwind CSS (utility-first styling)
-- Framer Motion (animations + scroll effects)
-- Lucide React (icons)
-- Kanit font (Google Fonts, weights 300–900)
+- Tailwind CSS
+- Framer Motion (animasyonlar + scroll efektleri)
+- Lucide React (ikonlar)
+- Kanit font (Google Fonts, 300–900)
 
-## Sections
+## Bölümler
 
-1. **Hero** — name, tagline, magnetic-hover portrait
-2. **About** — bio + skills grouped by Languages / Frameworks / Tools / AI
-3. **Services** — UI/UX Design, Web Design, Front-end Development, GenAI Integration
-4. **Projects** — sticky-stacking cards for AI Tutor, PiLearn, ResumeIQ, Notch
-5. **Contact** — Email, WhatsApp, LinkedIn, GitHub
+1. **Hero** — isim, slogan, hero video
+2. **Hakkımda** — bio + yetenekler + sertifika
+3. **Hizmetler** — hizmet listesi + süreç adımları
+4. **Projeler** — sticky-stacking proje kartları
+5. **İletişim** — E-posta, WhatsApp, Instagram
 
-## Run locally
+## Yerel çalıştırma
 
 ```bash
 npm install
 npm run dev      # http://localhost:5173
 npm run build    # production build → /dist
-npm run preview  # serve /dist locally
+npm run preview  # /dist önizleme
 ```
 
-## Deploy to Vercel
+## Vercel'e deploy
 
-Push to GitHub → import the repo at [vercel.com/new](https://vercel.com/new) → click Deploy. No environment variables needed.
+```bash
+vercel --prod --yes
+```
 
-## Project structure
+## Proje yapısı
 
 ```
 src/
-├── App.tsx                    # composes all sections
-├── main.tsx                   # React entry
-├── index.css                  # global styles + .hero-heading gradient
+├── App.tsx                    # tüm bölümleri birleştirir
+├── main.tsx                   # React giriş noktası
+├── index.css                  # global stiller
 └── components/
-    ├── HeroSection.tsx        # navbar, massive heading, magnetic portrait
-    ├── AboutSection.tsx       # bio, animated text, skills grid
-    ├── ServicesSection.tsx    # white section, 4 numbered services
-    ├── ProjectsSection.tsx    # sticky-stacking project cards
-    ├── ContactSection.tsx     # 4 contact methods with icons
+    ├── HeroSection.tsx        # navbar, hero video, isim
+    ├── AboutSection.tsx       # bio, yetenekler, sertifika
+    ├── ServicesSection.tsx    # hizmetler + süreç
+    ├── ProjectsSection.tsx    # proje kartları
+    ├── ContactSection.tsx     # iletişim yöntemleri
     │
-    ├── ContactButton.tsx      # gradient pill CTA
-    ├── LiveProjectButton.tsx  # ghost outline pill
-    ├── FadeIn.tsx             # whileInView animation wrapper
-    ├── Magnet.tsx             # mouse-following magnetic hover
-    └── AnimatedText.tsx       # char-by-char scroll-driven reveal
+    ├── ContactButton.tsx
+    ├── LiveProjectButton.tsx
+    ├── FadeIn.tsx
+    ├── Magnet.tsx
+    └── AnimatedText.tsx
 ```
-
-## Featured projects
-
-| Project | Live | Built with |
-|---|---|---|
-| ResumeIQ | [resumeiq-harsh.vercel.app](https://resumeiq-harsh.vercel.app) | React, Gemini API, Vercel |
-| Notch | [notch-zeta.vercel.app](https://notch-zeta.vercel.app) | React, Tailwind, Framer Motion |
-
-## Customisation
-
-| Want to change | Open this file |
-|---|---|
-| Name, nav links, hero text | `src/components/HeroSection.tsx` |
-| About paragraph, skills list | `src/components/AboutSection.tsx` |
-| Services list | `src/components/ServicesSection.tsx` (`SERVICES` array) |
-| Projects, screenshots, live URLs | `src/components/ProjectsSection.tsx` (`PROJECTS` array) |
-| Contact methods | `src/components/ContactSection.tsx` (`CONTACT_METHODS` array) |
-| Project screenshots | drop new images in `public/` and reference as `/filename.png` |
-| Brand gradient, font, dark colour | `src/index.css` and `tailwind.config.js` |
-| Page title, meta description | `index.html` |
-
-## Credits
-
-Designed & built by **Harsh Goyal** · [LinkedIn](https://www.linkedin.com/in/harsh-goyal-7900b2256/) · [GitHub](https://github.com/harshgoyal27)
