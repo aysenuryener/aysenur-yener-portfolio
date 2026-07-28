@@ -3,7 +3,7 @@ import ContactButton from './ContactButton';
 import AnimatedText from './AnimatedText';
 
 const ABOUT_TEXT =
-  "AI-native bir yaratıcı üretim yaklaşımıyla çalışıyorum: her marka için butik stüdyo hassasiyetinde, kişiye özel görsel dünyalar kuruyorum. Sektöre özel, yapay zeka destekli web siteleri ve dijital sistemler de tasarlıyorum — randevu sistemlerinden marka görseline kadar. Yapay Zeka Kullanımı ve Prompt Uzmanlığı sertifikalıyım. Süreç boyunca tek muhatabınız benim — ajans kalabalığı olmadan, doğrudan iletişim ve hızlı teslimat.";
+  "I work with an AI-native creative production approach: building bespoke visual worlds for every brand, with the precision of a boutique studio. I also design industry-specific, AI-powered websites and digital systems — from booking systems to brand visuals. I hold a certification in AI Usage & Prompt Expertise. I'm your only point of contact throughout the process — direct communication and fast delivery, with no agency overhead.";
 
 const AboutSection = () => {
   return (
@@ -83,7 +83,7 @@ const AboutSection = () => {
             className="hero-heading font-black uppercase leading-none tracking-tight"
             style={{ fontSize: 'clamp(3rem, 12vw, 160px)' }}
           >
-            Hakkımda
+            About Me
           </h2>
         </FadeIn>
 
@@ -99,24 +99,24 @@ const AboutSection = () => {
                       <div className="flex flex-col gap-5 sm:gap-6">
                         {[
                           {
-                            label: 'Uzmanlık Alanları',
-                            items: ['Moda', 'Aksesuar', 'Güzellik', 'İç Mekan', 'Gastronomi', 'Otomotiv', 'Yaşam'],
+                            label: 'Areas of Expertise',
+                            items: ['Fashion', 'Accessories', 'Beauty', 'Interior', 'Gastronomy', 'Automotive', 'Lifestyle'],
                           },
                           {
-                            label: 'Hizmetler',
-                            items: ['Web Tasarım', 'Randevu & Rezervasyon Sistemleri', 'Yapay Zeka Entegrasyonu', 'Marka Görseli & Video Üretimi'],
+                            label: 'Services',
+                            items: ['Web Design', 'Booking & Reservation Systems', 'AI Integration', 'Brand Visuals & Video Production'],
                           },
                           {
-                            label: 'Teknolojiler',
+                            label: 'Technologies',
                             items: ['React', 'Next.js', 'Tailwind', 'Supabase'],
                           },
                           {
-                            label: 'Araçlar & Platformlar',
+                            label: 'Tools & Platforms',
                             items: ['Figma', 'Vercel', 'Git', 'GitHub', 'Canva'],
                           },
                           {
-                            label: 'Yapay Zeka',
-                            items: ['Claude', 'Gemini', 'OpenAI', 'Prompt Mühendisliği'],
+                            label: 'Artificial Intelligence',
+                            items: ['Claude', 'Gemini', 'OpenAI', 'Prompt Engineering'],
                           },
                         ].map((group) => (
                           <div
@@ -144,7 +144,7 @@ const AboutSection = () => {
                     <FadeIn delay={0.2} className="w-full max-w-3xl">
                       <div className="flex flex-col items-center gap-4">
                         <span className="text-xs uppercase tracking-widest text-[#D7E2EA]/40">
-                          Sertifika
+                          Certificate
                         </span>
                         <a
                           href="/certificate.jpg"
@@ -154,14 +154,14 @@ const AboutSection = () => {
                         >
                           <img
                             src="/certificate.jpg"
-                            alt="Yapay Zeka Kullanımı ve Prompt Uzmanlığı Sertifikası"
+                            alt="AI Usage & Prompt Expertise Certificate"
                             className="w-full h-auto"
                             loading="lazy"
                             draggable={false}
                           />
                         </a>
                         <p className="text-center text-sm text-[#D7E2EA]/60 max-w-md">
-                          Yapay Zeka Kullanımı ve Prompt Uzmanlığı Eğitimi — Ataşehir Adıgüzel MYO, 2026
+                          AI Usage & Prompt Expertise Training — Ataşehir Adıgüzel Vocational School, 2026
                         </p>
                       </div>
                     </FadeIn>

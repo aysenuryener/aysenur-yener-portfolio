@@ -11,7 +11,7 @@ interface ContactMethod {
 const CONTACT_METHODS: ContactMethod[] = [
   {
     icon: Mail,
-    label: 'E-posta',
+    label: 'Email',
     value: 'aysenuryener890@gmail.com',
     href: 'mailto:aysenuryener890@gmail.com',
   },
@@ -42,7 +42,7 @@ const ContactSection = () => {
           className="hero-heading text-center font-black uppercase tracking-tight leading-none mb-4"
           style={{ fontSize: 'clamp(3rem, 12vw, 160px)' }}
         >
-          İletişime Geçin
+          Get in Touch
         </h2>
       </FadeIn>
 
@@ -51,7 +51,7 @@ const ContactSection = () => {
           className="text-center font-light uppercase tracking-widest text-[#D7E2EA]/60 mb-12 sm:mb-16 md:mb-20"
           style={{ fontSize: 'clamp(0.85rem, 1.4vw, 1.1rem)' }}
         >
-          Size uygun olan kanalı seçin
+          Choose the channel that works for you
         </p>
       </FadeIn>
 
@@ -117,7 +117,7 @@ const ContactSection = () => {
             className="font-light uppercase tracking-widest text-[#D7E2EA]/50"
             style={{ fontSize: 'clamp(0.7rem, 1.1vw, 0.9rem)' }}
           >
-            Rize'de tasarlandı ve geliştirildi
+            Designed & built in Rize, Türkiye
           </span>
         </div>
       </FadeIn>

@@ -2,9 +2,9 @@ import { useState, useEffect, useRef } from 'react';
 import FadeIn from './FadeIn';
 
 const NAV_LINKS = [
-  { label: 'Hakkımda', href: '#about' },
-  { label: 'Projeler', href: '#projects' },
-  { label: 'İletişim', href: '#contact' },
+  { label: 'About', href: '#about' },
+  { label: 'Projects', href: '#projects' },
+  { label: 'Contact', href: '#contact' },
 ];
 
 const HeroSection = () => {
@@ -126,7 +126,7 @@ const HeroSection = () => {
               href="#contact"
               className="inline-flex items-center rounded-full border border-white/20 bg-white/10 px-4 py-2 sm:px-5 sm:py-2.5 text-[10px] sm:text-xs font-medium uppercase tracking-[0.2em] text-white backdrop-blur-md transition hover:bg-white/20 hover:scale-[1.03]"
             >
-              Bana Ulaşın
+              Get in Touch
             </a>
           </div>
         </FadeIn>
@@ -151,13 +151,13 @@ const HeroSection = () => {
 
             <FadeIn delay={0.85} y={20}>
               <p className="mt-5 md:mt-7 text-[10px] sm:text-xs md:text-sm font-medium uppercase tracking-[0.3em] text-white/75">
-                Markalar İçin Görsel Dünyalar Tasarlıyoruz
+                Designing Visual Worlds For Brands
               </p>
             </FadeIn>
 
             <FadeIn delay={1.0} y={20}>
               <p className="mt-4 max-w-xl text-xs sm:text-sm md:text-base font-light text-white/60">
-                AI destekli premium kreatif prodüksiyon — ürün görselleştirme, kampanya tasarımı ve marka hikayesi anlatımı.
+                AI-powered premium creative production — product visualization, campaign design, and brand storytelling.
               </p>
             </FadeIn>
           </div>
@@ -169,7 +169,7 @@ const HeroSection = () => {
           <FadeIn delay={1.1} y={20}>
             <a href="#about" aria-label="Scroll to next section" className="group flex flex-col items-center gap-3">
               <span className="text-[9px] sm:text-[10px] font-medium uppercase tracking-[0.35em] text-white/70 transition group-hover:text-white">
-                Kaydır
+                Scroll
               </span>
               <div className="relative h-12 w-px overflow-hidden bg-white/20">
                 <span
@@ -188,7 +188,7 @@ const HeroSection = () => {
                   className="hidden sm:inline text-[10px] font-medium uppercase tracking-[0.25em] text-white/80"
                   style={{ animation: 'pulseFade 2s ease-in-out infinite' }}
                 >
-                  Ses için dokun
+                  Tap for sound
                 </span>
               )}
               <button

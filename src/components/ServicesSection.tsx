@@ -4,49 +4,49 @@ import FadeIn from './FadeIn';
 const SERVICES = [
   {
     number: '01',
-    title: 'Web Tasarım',
+    title: 'Web Design',
     description:
-      'Kullanıcı akışını, hiyerarşiyi ve görsel netliği önceliklendiren sade, etkileyici arayüzler tasarlıyorum — fikirleri insanların kullanmaktan keyif aldığı deneyimlere dönüştürüyorum.',
+      'I design clean, compelling interfaces that prioritize user flow, hierarchy, and visual clarity — turning ideas into experiences people enjoy using.',
   },
   {
     number: '02',
-    title: 'Randevu & Rezervasyon Sistemleri',
+    title: 'Booking & Reservation Systems',
     description:
-      'Klinik, restoran ve hizmet sektörleri için uçtan uca randevu/rezervasyon sistemleri kuruyorum — React, Next.js ve Tailwind ile her ekranda kusursuz, Vercel üzerinde sorunsuz yayında.',
+      'I build end-to-end booking/reservation systems for clinics, restaurants, and service businesses — flawless on every screen with React, Next.js, and Tailwind, running smoothly on Vercel.',
   },
   {
     number: '03',
-    title: 'Yapay Zeka Entegrasyonu',
+    title: 'AI Integration',
     description:
-      'Gemini, Claude ve OpenAI API\'lerini gerçek ürünlere bağlıyorum — içerik üretim araçlarından müşteri destek sistemlerine kadar.',
+      'I connect Gemini, Claude, and OpenAI APIs to real products — from content generation tools to customer support systems.',
   },
   {
     number: '04',
-    title: 'Ürün Görselleştirme',
+    title: 'Product Visualization',
     description:
-      'Fiziksel çekim gerektirmeden premium kalitede, sonsuz varyasyonlu ürün görselleri üretiyorum.',
+      'I produce premium-quality product imagery with endless variations, with no physical photoshoot required.',
   },
   {
     number: '05',
-    title: 'Kampanya Tasarımı',
+    title: 'Campaign Design',
     description:
-      'Uçtan uca kreatif konsept ve görsel kampanya üretimi — markanız için bütünlüklü bir görsel dil kuruyorum.',
+      'End-to-end creative concept and visual campaign production — building a cohesive visual language for your brand.',
   },
   {
     number: '06',
-    title: 'Marka Hikayesi Anlatımı',
+    title: 'Brand Storytelling',
     description:
-      'Markanızın duygusal dilini görsel anlatıya, sosyal medya ve reklam içeriklerine dönüştürüyorum.',
+      'I translate your brand\'s emotional language into visual narrative, social media, and ad content.',
   },
   {
     number: '07',
-    title: 'Sektöre Özel Site Geliştirme',
+    title: 'Industry-Specific Site Development',
     description:
-      'Her sektörün kendi diline ve ihtiyacına uygun, özelleştirilebilir web sistemleri geliştiriyorum — sıfırdan tasarım yerine hızlı, sağlam ve ölçeklenebilir bir temel sunuyorum.',
+      'I develop customizable web systems tailored to each industry\'s language and needs — a fast, solid, scalable foundation instead of starting from scratch.',
   },
 ];
 
-const SUREC = ['Keşif', 'Konsept', 'Üretim', 'Revizyon', 'Teslimat'];
+const SUREC = ['Discovery', 'Concept', 'Production', 'Revision', 'Delivery'];
 
 const ServicesSection = () => {
   return (
@@ -59,7 +59,7 @@ const ServicesSection = () => {
           className="text-center font-black uppercase text-[#0C0C0C] mb-16 sm:mb-20 md:mb-28 leading-none"
           style={{ fontSize: 'clamp(3rem, 12vw, 160px)' }}
         >
-          Hizmetler
+          Services
         </h2>
       </FadeIn>
 
@@ -107,7 +107,7 @@ const ServicesSection = () => {
 
       <div className="mx-auto max-w-5xl mt-16 sm:mt-20 md:mt-24">
         <FadeIn y={30}>
-          <p className="text-xs uppercase tracking-widest text-[#0C0C0C]/40 mb-8">Süreç</p>
+          <p className="text-xs uppercase tracking-widest text-[#0C0C0C]/40 mb-8">Process</p>
         </FadeIn>
         <div className="flex flex-wrap gap-y-6">
           {SUREC.map((adim, i) => (

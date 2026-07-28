@@ -6,7 +6,7 @@ interface ContactButtonProps {
 }
 
 const ContactButton = ({
-  label = 'İletişime Geç',
+  label = 'Get in Touch',
   href = '#contact',
   onClick,
   className = '',

@@ -5,7 +5,7 @@ interface LiveProjectButtonProps {
 }
 
 const LiveProjectButton = ({
-  label = 'Canlı Proje',
+  label = 'Live Project',
   href = '#',
   className = '',
 }: LiveProjectButtonProps) => {
