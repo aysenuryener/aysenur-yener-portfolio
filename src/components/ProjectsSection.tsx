@@ -154,6 +154,13 @@ const PROJECTS: ProjectData[] = [
     col1Image2: '/oz-istanbul-ilaclama.webp',
     col2Image: '/oz-istanbul-ilaclama.webp',
   },
+  {
+    group: 'Websites',
+    name: 'Ayşenur Yener — Brand Site',
+    description:
+      'Main client-facing brand website — a fuller showcase of services and work, launching soon.',
+    liveUrl: '#',
+  },
 ];
 
 const initials = (name: string) =>
