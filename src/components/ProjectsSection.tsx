@@ -158,8 +158,11 @@ const PROJECTS: ProjectData[] = [
     group: 'Websites',
     name: 'Ayşenur Yener — Brand Site',
     description:
-      'Main client-facing brand website — a fuller showcase of services and work, launching soon.',
-    liveUrl: '#',
+      "The studio's own brand site, built in three languages — English, Turkish and Arabic. Presents premium product visuals, campaign work and brand storytelling, with an introduction video and a direct project enquiry flow.",
+    liveUrl: 'https://indexhtml-five-beta.vercel.app',
+    col1Image1: '/projects/ay-studio-1.webp',
+    col1Image2: '/projects/ay-studio-2.webp',
+    col2Image: '/projects/ay-studio-3.webp',
   },
 ];
 
