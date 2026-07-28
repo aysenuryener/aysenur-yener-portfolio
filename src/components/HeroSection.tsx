@@ -135,14 +135,14 @@ const HeroSection = () => {
         <div className="flex flex-1 items-center">
           <div className="w-full max-w-7xl px-6 md:px-10">
             <FadeIn delay={0.3} y={20}>
-              <p className="mb-4 text-[10px] sm:text-xs font-medium uppercase tracking-[0.35em] text-white/60">
+              <p className="notranslate mb-4 text-[10px] sm:text-xs font-medium uppercase tracking-[0.35em] text-white/60">
                 AY AI Creative Studio
               </p>
             </FadeIn>
 
             <FadeIn delay={0.5} y={40}>
               <h1
-                className="font-black uppercase leading-[0.88] tracking-tight text-white"
+                className="notranslate font-black uppercase leading-[0.88] tracking-tight text-white"
                 style={{ fontSize: 'clamp(3rem, 12vw, 10.5rem)' }}
               >
                 Ayşenur<br />Yener

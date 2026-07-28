@@ -245,7 +245,7 @@ const ProjectCard = ({ project, displayNumber, index, total }: ProjectCardProps)
 
             <div className="flex flex-col gap-1 sm:gap-3 pt-1 sm:pt-3 md:pt-4 min-w-0 flex-1">
               <h3
-                className="font-medium uppercase text-[#D7E2EA] leading-tight"
+                className="notranslate font-medium uppercase text-[#D7E2EA] leading-tight"
                 style={{ fontSize: 'clamp(1.1rem, 2.2vw, 2.1rem)' }}
               >
                 {project.name}

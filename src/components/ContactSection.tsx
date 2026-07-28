@@ -108,7 +108,7 @@ const ContactSection = () => {
       <FadeIn delay={0.4} y={20}>
         <div className="mx-auto mt-20 sm:mt-24 md:mt-28 flex max-w-5xl flex-col items-center gap-3 border-t border-[#D7E2EA]/10 pt-8 text-center sm:flex-row sm:justify-between">
           <span
-            className="font-light uppercase tracking-widest text-[#D7E2EA]/50"
+            className="notranslate font-light uppercase tracking-widest text-[#D7E2EA]/50"
             style={{ fontSize: 'clamp(0.7rem, 1.1vw, 0.9rem)' }}
           >
             © 2026 AY AI Creative Studio
