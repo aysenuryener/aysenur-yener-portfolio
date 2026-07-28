@@ -150,7 +150,9 @@ const PROJECTS: ProjectData[] = [
     description:
       'Multi-page service website for a pest control company, built for fast loading and local visibility, with call and WhatsApp always in reach.',
     liveUrl: '#',
-    // NOTE: awaiting /public/oz-istanbul-ilaclama.jpg from the user — placeholder shown until then.
+    col1Image1: '/oz-istanbul-ilaclama.webp',
+    col1Image2: '/oz-istanbul-ilaclama.webp',
+    col2Image: '/oz-istanbul-ilaclama.webp',
   },
 ];
 
