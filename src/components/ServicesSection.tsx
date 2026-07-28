@@ -44,6 +44,12 @@ const SERVICES = [
     description:
       'I develop customizable web systems tailored to each industry\'s language and needs — a fast, solid, scalable foundation instead of starting from scratch.',
   },
+  {
+    number: '08',
+    title: 'Automation',
+    description:
+      'I automate repetitive business workflows — from lead follow-ups to content and reporting pipelines — so tasks run on their own instead of eating up your day.',
+  },
 ];
 
 const SUREC = ['Discovery', 'Concept', 'Production', 'Revision', 'Delivery'];

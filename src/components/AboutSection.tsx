@@ -95,28 +95,16 @@ const AboutSection = () => {
                     />
 
                     {/* Skills */}
-                    <FadeIn delay={0.15} className="w-full max-w-5xl">
-                      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 text-left">
+                    <FadeIn delay={0.15} className="w-full max-w-3xl">
+                      <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 sm:gap-8 text-left">
                         {[
                           {
                             label: 'Areas of Expertise',
-                            items: ['Fashion', 'Accessories', 'Beauty', 'Interior', 'Gastronomy', 'Automotive', 'Lifestyle'],
+                            items: ['Fashion', 'Accessories', 'Beauty', 'Interior', 'Gastronomy', 'Automotive', 'Lifestyle', 'Advertising Visuals & Video'],
                           },
                           {
                             label: 'Services',
                             items: ['Web Design', 'Booking & Reservation Systems', 'AI Integration', 'Brand Visuals & Video Production'],
-                          },
-                          {
-                            label: 'Technologies',
-                            items: ['React', 'Next.js', 'Tailwind', 'Supabase'],
-                          },
-                          {
-                            label: 'Tools & Platforms',
-                            items: ['Figma', 'Vercel', 'Git', 'GitHub', 'Canva'],
-                          },
-                          {
-                            label: 'Artificial Intelligence',
-                            items: ['Claude', 'Gemini', 'OpenAI', 'Prompt Engineering'],
                           },
                         ].map((group) => (
                           <div key={group.label} className="flex flex-col gap-3">
