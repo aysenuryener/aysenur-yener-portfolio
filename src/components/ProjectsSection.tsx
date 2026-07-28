@@ -7,12 +7,12 @@ type ProjectGroup = 'Applications' | 'Websites';
 
 interface ProjectData {
   group: ProjectGroup;
-  category: string;
   name: string;
   description: string;
   liveUrl: string;
   badge?: string;
   video?: string;
+  poster?: string;
   col1Image1?: string;
   col1Image2?: string;
   col2Image?: string;
@@ -22,152 +22,135 @@ const PROJECTS: ProjectData[] = [
   // ── Applications ──────────────────────────────────────────────
   {
     group: 'Applications',
-    category: 'React, Supabase, PostgreSQL',
-    name: 'Yener Carpet Cleaning & Auto Detailing',
+    name: 'Yener Halı Yıkama ve Oto Kuaför',
     description:
-      'Full operations platform for a carpet cleaning business: order intake, customer records, job tracking and status updates. Currently in daily production use.',
+      'Service website covering nine cleaning categories, designed to turn local searches into phone calls and WhatsApp messages.',
     liveUrl: 'https://kalkanderehalıyıkama.com.tr',
-    col1Image1: '/yener-hali-yikama.png',
-    col1Image2: '/yener-hali-yikama.png',
-    col2Image: '/yener-hali-yikama.png',
+    col1Image1: '/yener-hali-yikama.webp',
+    col1Image2: '/yener-hali-yikama.webp',
+    col2Image: '/yener-hali-yikama.webp',
   },
   {
     group: 'Applications',
-    category: 'Python, Gemini API, Speech Recognition',
     name: 'Ayora',
     description:
-      'A personal AI voice assistant with a real-time interface — live system monitoring, weather, and natural spoken conversation in both English and Turkish. Built from scratch as a desktop voice core.',
+      'A personal voice assistant with a live interface. Understands and answers naturally in both English and Turkish, alongside real-time system and environment readouts.',
     liveUrl: '#',
     badge: 'Internal tool — not publicly accessible',
     video: '/projects/ayora.mp4',
+    poster: '/projects/ayora-poster.webp',
   },
   {
     group: 'Applications',
-    category: 'React, TypeScript, Supabase',
     name: 'AY Lingo',
     description:
-      'Multilingual language-learning application designed to be simple enough for children while remaining useful for adult learners.',
+      'A language-learning app simple enough for children — audio flashcards, quizzes, daily targets and progress tracking.',
     liveUrl: 'https://ay-lingo.vercel.app',
-    col1Image1: '/ay-lingo.png',
-    col1Image2: '/ay-lingo.png',
-    col2Image: '/ay-lingo.png',
+    col1Image1: '/ay-lingo.webp',
+    col1Image2: '/ay-lingo.webp',
+    col2Image: '/ay-lingo.webp',
   },
   {
     group: 'Applications',
-    category: 'Next.js 15, Prisma, Supabase, Inngest',
     name: 'Lead Hunter',
     description:
-      'AI-powered lead intelligence platform. Discovers and scores potential business clients by sector and location, with automated qualification and outreach pipelines.',
+      'Finds and prioritises potential clients. Every business is scored on two independent axes — spending capacity and what is missing from their current presence — so outreach starts with the companies most likely to say yes. Includes pipeline tracking and export.',
     liveUrl: '#',
     badge: 'Internal tool — not publicly accessible',
-    col1Image1: '/lead-hunter.png',
-    col1Image2: '/lead-hunter.png',
-    col2Image: '/lead-hunter.png',
+    col1Image1: '/lead-hunter.webp',
+    col1Image2: '/lead-hunter.webp',
+    col2Image: '/lead-hunter.webp',
   },
   {
     group: 'Applications',
-    category: 'Next.js, TypeScript, Tailwind, Three.js',
     name: 'AY Master Web OS',
     description:
-      'Config-driven website framework that generates premium, sector-specific sites from a shared design engine — with live theme, typography, motion, and 3D scene builders.',
+      'Produces complete, industry-specific websites across thirteen sectors. Choose an industry and a look; the site assembles itself, and everything is managed from a single panel afterwards.',
     liveUrl: '#',
     badge: 'Internal tool — not publicly accessible',
-    col1Image1: '/ay-master-web-os.png',
-    col1Image2: '/ay-master-web-os.png',
-    col2Image: '/ay-master-web-os.png',
+    col1Image1: '/ay-master-web-os.webp',
+    col1Image2: '/ay-master-web-os.webp',
+    col2Image: '/ay-master-web-os.webp',
   },
   {
     group: 'Applications',
-    category: 'Next.js, TypeScript, Supabase',
     name: 'AY Content Director',
-    description: 'Provider-independent AI content management application.',
-    liveUrl: 'https://ay-content-director.vercel.app',
-    col1Image1: '/ay-brand-director.jpg',
-    col1Image2: '/ay-brand-director.jpg',
-    col2Image: '/ay-brand-director.jpg',
+    description:
+      'An AI content tool for brands — generates on-brand marketing and social copy, remembers what has already been produced to avoid repeats, and keeps a searchable archive of everything created.',
+    liveUrl: '#',
+    badge: 'Internal tool — not publicly accessible',
+    col1Image1: '/ay-brand-director.webp',
+    col1Image2: '/ay-brand-director.webp',
+    col2Image: '/ay-brand-director.webp',
   },
 
   // ── Websites ───────────────────────────────────────────────────
   {
     group: 'Websites',
-    category: 'React, Cloudflare Workers, Supabase',
     name: 'Köşe Bucak',
     description:
-      'Made-to-measure e-commerce platform. Customers order by entering custom dimensions with dynamic pricing, integrated payments, order and shipping tracking, plus an admin panel with built-in analytics.',
+      'Made-to-measure e-commerce for floor seating. Customers enter their own dimensions and watch the price update instantly, then order, pay and follow delivery. Products, pricing and sales are managed from an admin panel.',
     liveUrl: 'https://minder-sitesi.kosebucak.workers.dev',
-    col1Image1: '/kose-bucak.png',
-    col1Image2: '/kose-bucak.png',
-    col2Image: '/kose-bucak.png',
+    col1Image1: '/kose-bucak.webp',
+    col1Image2: '/kose-bucak.webp',
+    col2Image: '/kose-bucak.webp',
   },
   {
     group: 'Websites',
-    category: 'React, Vite, TypeScript',
     name: 'Urban Bite',
     description:
-      'Modern, city-style restaurant website with a clean, contemporary digital presence.',
+      'Restaurant website with a full menu, reservation flow and customer accounts, built around a dark editorial identity.',
     liveUrl: 'https://urban-bite-five.vercel.app',
-    col1Image1: '/urban-bite.png',
-    col1Image2: '/urban-bite.png',
-    col2Image: '/urban-bite.png',
+    col1Image1: '/urban-bite.webp',
+    col1Image2: '/urban-bite.webp',
+    col2Image: '/urban-bite.webp',
   },
   {
     group: 'Websites',
-    category: 'React, WebP optimization',
     name: 'AY Coffee House',
     description:
       'Trilingual (English / Turkish / Arabic) five-page restaurant website with an optimized card-based menu system.',
     liveUrl: 'https://ay-coffee-house.vercel.app',
-    col1Image1: '/ay-coffee-house.jpg',
-    col1Image2: '/ay-coffee-house.jpg',
-    col2Image: '/ay-coffee-house.jpg',
+    col1Image1: '/ay-coffee-house.webp',
+    col1Image2: '/ay-coffee-house.webp',
+    col2Image: '/ay-coffee-house.webp',
   },
   {
     group: 'Websites',
-    category: 'React, Tailwind',
     name: 'AY Liman',
     description: 'Aegean coast restaurant portfolio — a fictional dining concept built as a creative showcase.',
     liveUrl: '#',
-    col1Image1: '/ay-liman.jpg',
-    col1Image2: '/ay-liman.jpg',
-    col2Image: '/ay-liman.jpg',
+    col1Image1: '/ay-liman.webp',
+    col1Image2: '/ay-liman.webp',
+    col2Image: '/ay-liman.webp',
   },
   {
     group: 'Websites',
-    category: 'React, Tailwind, Framer Motion',
-    name: 'AY Mobilya',
-    description:
-      'Luxury furniture showcase site with a refined editorial layout and AI-generated product imagery.',
-    liveUrl: '#',
-  },
-  {
-    group: 'Websites',
-    category: 'Next.js, TypeScript, Tailwind',
     name: 'AY Eye Clinic — Clinic System',
     description:
       'Multi-sector clinic appointment booking system demo, with a live switchable sector engine.',
     liveUrl: 'https://ay-klinik-demo.vercel.app',
-    col1Image1: '/ay-klinik-demo.jpg',
-    col1Image2: '/ay-klinik-demo.jpg',
-    col2Image: '/ay-klinik-demo.jpg',
+    col1Image1: '/ay-klinik-demo.webp',
+    col1Image2: '/ay-klinik-demo.webp',
+    col2Image: '/ay-klinik-demo.webp',
   },
   {
     group: 'Websites',
-    category: 'Next.js, TypeScript, Tailwind',
     name: 'AY Eye Clinic — Marketing Site',
     description:
       'Privacy-compliant clinic marketing and reservation template with patient consent flows.',
     liveUrl: 'https://vista-goz-web.vercel.app',
-    col1Image1: '/ay-goz-sagligi.jpg',
-    col1Image2: '/ay-goz-sagligi.jpg',
-    col2Image: '/ay-goz-sagligi.jpg',
+    col1Image1: '/ay-goz-sagligi.webp',
+    col1Image2: '/ay-goz-sagligi.webp',
+    col2Image: '/ay-goz-sagligi.webp',
   },
   {
     group: 'Websites',
-    category: 'React, SEO optimization',
     name: 'Öz İstanbul Pest Control',
     description:
-      'Multi-page service website engineered for SEO performance and fast load times, built for lead generation.',
+      'Multi-page service website for a pest control company, built for fast loading and local visibility, with call and WhatsApp always in reach.',
     liveUrl: '#',
+    // NOTE: awaiting /public/oz-istanbul-ilaclama.jpg from the user — placeholder shown until then.
   },
 ];
 
@@ -219,6 +202,7 @@ const ProjectCard = ({ project, displayNumber, index, total }: ProjectCardProps)
   const cardRef = useRef<HTMLDivElement>(null);
   const videoRef = useRef<HTMLVideoElement>(null);
   const [videoMuted, setVideoMuted] = useState(true);
+  const [videoStarted, setVideoStarted] = useState(false);
 
   const { scrollYProgress } = useScroll({
     target: cardRef,
@@ -230,9 +214,11 @@ const ProjectCard = ({ project, displayNumber, index, total }: ProjectCardProps)
 
   const toggleVideoMute = () => {
     const v = videoRef.current;
-    if (!v) return;
-    v.muted = !v.muted;
-    setVideoMuted(v.muted);
+    if (v && !videoStarted) {
+      setVideoStarted(true);
+      v.play().catch(() => {});
+    }
+    setVideoMuted((m) => !m);
   };
 
   return (
@@ -256,12 +242,6 @@ const ProjectCard = ({ project, displayNumber, index, total }: ProjectCardProps)
             </div>
 
             <div className="flex flex-col gap-1 sm:gap-3 pt-1 sm:pt-3 md:pt-4 min-w-0 flex-1">
-              <span
-                className="font-light uppercase tracking-widest text-[#D7E2EA]/60"
-                style={{ fontSize: 'clamp(0.65rem, 1.2vw, 1rem)' }}
-              >
-                {project.category}
-              </span>
               <h3
                 className="font-medium uppercase text-[#D7E2EA] leading-tight"
                 style={{ fontSize: 'clamp(1.1rem, 2.2vw, 2.1rem)' }}
@@ -299,11 +279,11 @@ const ProjectCard = ({ project, displayNumber, index, total }: ProjectCardProps)
             <video
               ref={videoRef}
               src={project.video}
-              autoPlay
-              muted
+              poster={project.poster}
+              muted={videoMuted}
               loop
               playsInline
-              preload="auto"
+              preload="none"
               className="h-full w-full cursor-pointer object-cover"
             />
             <button

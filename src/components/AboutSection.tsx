@@ -95,8 +95,8 @@ const AboutSection = () => {
                     />
 
                     {/* Skills */}
-                    <FadeIn delay={0.15} className="w-full max-w-3xl">
-                      <div className="flex flex-col gap-5 sm:gap-6">
+                    <FadeIn delay={0.15} className="w-full max-w-5xl">
+                      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 text-left">
                         {[
                           {
                             label: 'Areas of Expertise',
@@ -119,11 +119,8 @@ const AboutSection = () => {
                             items: ['Claude', 'Gemini', 'OpenAI', 'Prompt Engineering'],
                           },
                         ].map((group) => (
-                          <div
-                            key={group.label}
-                            className="flex flex-col sm:flex-row sm:items-baseline gap-2 sm:gap-5"
-                          >
-                            <span className="text-xs uppercase tracking-widest text-[#D7E2EA]/40 sm:w-44 sm:shrink-0 sm:text-right">
+                          <div key={group.label} className="flex flex-col gap-3">
+                            <span className="text-xs uppercase tracking-widest text-[#D7E2EA]/40">
                               {group.label}
                             </span>
                             <div className="flex flex-wrap gap-2">
