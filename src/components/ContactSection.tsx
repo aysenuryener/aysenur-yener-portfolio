@@ -12,8 +12,8 @@ const CONTACT_METHODS: ContactMethod[] = [
   {
     icon: Mail,
     label: 'Email',
-    value: 'aysenuryener890@gmail.com',
-    href: 'mailto:aysenuryener890@gmail.com',
+    value: 'info@aysenuryener.com.tr',
+    href: 'mailto:info@aysenuryener.com.tr',
   },
   {
     icon: MessageCircle,
