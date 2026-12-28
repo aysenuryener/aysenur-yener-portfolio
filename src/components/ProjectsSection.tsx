@@ -3,7 +3,7 @@ import { motion, useScroll, useTransform } from 'framer-motion';
 import FadeIn from './FadeIn';
 import LiveProjectButton from './LiveProjectButton';
 
-type ProjectGroup = 'Applications' | 'Websites';
+type ProjectGroup = 'Applications' | 'Websites' | 'Games';
 
 interface ProjectData {
   group: ProjectGroup;
@@ -11,6 +11,8 @@ interface ProjectData {
   description: string;
   liveUrl: string;
   badge?: string;
+  buttonLabel?: string;
+  imageFocus?: string;
   video?: string;
   poster?: string;
   col1Image1?: string;
@@ -19,17 +21,7 @@ interface ProjectData {
 }
 
 const PROJECTS: ProjectData[] = [
-  // ── Applications ──────────────────────────────────────────────
-  {
-    group: 'Applications',
-    name: 'Yener Halı Yıkama ve Oto Kuaför',
-    description:
-      'Service website covering nine cleaning categories, designed to turn local searches into phone calls and WhatsApp messages.',
-    liveUrl: 'https://kalkanderehalıyıkama.com.tr',
-    col1Image1: '/yener-hali-yikama.webp',
-    col1Image2: '/yener-hali-yikama.webp',
-    col2Image: '/yener-hali-yikama.webp',
-  },
+  // ── Applications ────────────────────────────────────────────────
   {
     group: 'Applications',
     name: 'Ayora',
@@ -84,7 +76,38 @@ const PROJECTS: ProjectData[] = [
     col2Image: '/ay-brand-director.webp',
   },
 
-  // ── Websites ───────────────────────────────────────────────────
+  // ── Websites ────────────────────────────────────────────────────
+  {
+    group: 'Websites',
+    name: 'KYNEE',
+    description:
+      'Bilingual online store for a cap brand inspired by symbols. Collection, product pages and admin panel in one place.',
+    liveUrl: 'https://kynee.com.tr/tr/urunler',
+    col1Image1: '/projects/kynee-1.webp',
+    col1Image2: '/projects/kynee-2.webp',
+    col2Image: '/projects/kynee-3.webp',
+    imageFocus: '78% 50%',
+  },
+  {
+    group: 'Websites',
+    name: 'Rabbit Heart',
+    description:
+      'Brand website for a Turkish olive and olive oil producer, with products, brand story and WhatsApp ordering.',
+    liveUrl: 'https://rabbitheartoliveoil.com',
+    col1Image1: '/projects/rabbit-heart-1.webp',
+    col1Image2: '/projects/rabbit-heart-2.webp',
+    col2Image: '/projects/rabbit-heart-3.webp',
+  },
+  {
+    group: 'Websites',
+    name: 'Yener Halı Yıkama ve Oto Kuaför',
+    description:
+      'Service website covering nine cleaning categories, designed to turn local searches into phone calls and WhatsApp messages.',
+    liveUrl: 'https://kalkanderehalıyıkama.com.tr',
+    col1Image1: '/yener-hali-yikama.webp',
+    col1Image2: '/yener-hali-yikama.webp',
+    col2Image: '/yener-hali-yikama.webp',
+  },
   {
     group: 'Websites',
     name: 'Köşe Bucak',
@@ -94,55 +117,6 @@ const PROJECTS: ProjectData[] = [
     col1Image1: '/kose-bucak.webp',
     col1Image2: '/kose-bucak.webp',
     col2Image: '/kose-bucak.webp',
-  },
-  {
-    group: 'Websites',
-    name: 'Urban Bite',
-    description:
-      'Restaurant website with a full menu, reservation flow and customer accounts, built around a dark editorial identity.',
-    liveUrl: 'https://urban-bite-five.vercel.app',
-    col1Image1: '/urban-bite.webp',
-    col1Image2: '/urban-bite.webp',
-    col2Image: '/urban-bite.webp',
-  },
-  {
-    group: 'Websites',
-    name: 'AY Coffee House',
-    description:
-      'Trilingual (English / Turkish / Arabic) five-page restaurant website with an optimized card-based menu system.',
-    liveUrl: 'https://ay-coffee-house.vercel.app',
-    col1Image1: '/ay-coffee-house.webp',
-    col1Image2: '/ay-coffee-house.webp',
-    col2Image: '/ay-coffee-house.webp',
-  },
-  {
-    group: 'Websites',
-    name: 'AY Liman',
-    description: 'Aegean coast restaurant portfolio — a fictional dining concept built as a creative showcase.',
-    liveUrl: '#',
-    col1Image1: '/ay-liman.webp',
-    col1Image2: '/ay-liman.webp',
-    col2Image: '/ay-liman.webp',
-  },
-  {
-    group: 'Websites',
-    name: 'AY Eye Clinic — Clinic System',
-    description:
-      'Multi-sector clinic appointment booking system demo, with a live switchable sector engine.',
-    liveUrl: 'https://ay-klinik-demo.vercel.app',
-    col1Image1: '/ay-klinik-demo.webp',
-    col1Image2: '/ay-klinik-demo.webp',
-    col2Image: '/ay-klinik-demo.webp',
-  },
-  {
-    group: 'Websites',
-    name: 'AY Eye Clinic — Marketing Site',
-    description:
-      'Privacy-compliant clinic marketing and reservation template with patient consent flows.',
-    liveUrl: 'https://vista-goz-web.vercel.app',
-    col1Image1: '/ay-goz-sagligi.webp',
-    col1Image2: '/ay-goz-sagligi.webp',
-    col2Image: '/ay-goz-sagligi.webp',
   },
   {
     group: 'Websites',
@@ -159,10 +133,116 @@ const PROJECTS: ProjectData[] = [
     name: 'Ayşenur Yener — Brand Site',
     description:
       "The studio's own brand site, built in three languages — English, Turkish and Arabic. Presents premium product visuals, campaign work and brand storytelling, with an introduction video and a direct project enquiry flow.",
-    liveUrl: 'https://indexhtml-five-beta.vercel.app',
-    col1Image1: '/projects/ay-studio-1.webp',
-    col1Image2: '/projects/ay-studio-2.webp',
-    col2Image: '/projects/ay-studio-3.webp',
+    liveUrl: 'https://www.aysenuryener.com.tr',
+    col1Image1: '/projects/ay-studio-2027-1.webp',
+    col1Image2: '/projects/ay-studio-2027-2.webp',
+    col2Image: '/projects/ay-studio-2027-3.webp',
+    imageFocus: '42% 50%',
+  },
+  {
+    group: 'Websites',
+    name: 'AY Rezidans',
+    description:
+      'Explorable digital model of a housing project: turn the building, pick an apartment, walk through the rooms. Sample project, in Turkish.',
+    liveUrl: 'https://www.aysenuryener.com.tr/ay-rezidans/',
+    col1Image1: '/projects/ay-rezidans-1.webp',
+    col1Image2: '/projects/ay-rezidans-2.webp',
+    col2Image: '/projects/ay-rezidans-3.webp',
+  },
+  {
+    group: 'Websites',
+    name: 'Dent',
+    description:
+      'Dental clinic website with a 3D tooth and implant you can turn by hand. Sample project.',
+    liveUrl: 'https://www.aysenuryener.com.tr/oyun/dent.html',
+    col1Image1: '/projects/dent-1.webp',
+    col1Image2: '/projects/dent-2.webp',
+    col2Image: '/projects/dent-3.webp',
+  },
+  {
+    group: 'Websites',
+    name: 'Urban Bite',
+    description:
+      'Restaurant website with a full menu, reservation flow and customer accounts, built around a dark editorial identity.',
+    liveUrl: 'https://urban-bite-five.vercel.app',
+    col1Image1: '/urban-bite.webp',
+    col1Image2: '/urban-bite.webp',
+    col2Image: '/urban-bite.webp',
+  },
+  {
+    group: 'Websites',
+    name: 'AY Coffee House',
+    description:
+      'Trilingual (English / Turkish / Arabic) five-page restaurant website with an optimized card-based menu system. Sample project.',
+    liveUrl: 'https://ay-coffee-house.vercel.app',
+    col1Image1: '/ay-coffee-house.webp',
+    col1Image2: '/ay-coffee-house.webp',
+    col2Image: '/ay-coffee-house.webp',
+  },
+  {
+    group: 'Websites',
+    name: 'AY Liman',
+    description: 'Aegean coast restaurant portfolio — a fictional dining concept built as a creative showcase.',
+    liveUrl: 'https://ay-liman.vercel.app',
+    col1Image1: '/ay-liman.webp',
+    col1Image2: '/ay-liman.webp',
+    col2Image: '/ay-liman.webp',
+  },
+  {
+    group: 'Websites',
+    name: 'AY Eye Clinic — Clinic System',
+    description:
+      'Multi-sector clinic appointment booking system demo, with a live switchable sector engine. Sample project.',
+    liveUrl: 'https://ay-klinik-demo.vercel.app',
+    col1Image1: '/ay-klinik-demo.webp',
+    col1Image2: '/ay-klinik-demo.webp',
+    col2Image: '/ay-klinik-demo.webp',
+  },
+  {
+    group: 'Websites',
+    name: 'AY Eye Clinic — Marketing Site',
+    description:
+      'Privacy-compliant clinic marketing and reservation template with patient consent flows. Sample project.',
+    liveUrl: 'https://vista-goz-web.vercel.app',
+    col1Image1: '/ay-goz-sagligi.webp',
+    col1Image2: '/ay-goz-sagligi.webp',
+    col2Image: '/ay-goz-sagligi.webp',
+  },
+
+  // ── Games ───────────────────────────────────────────────────────
+  {
+    group: 'Games',
+    name: 'Minik Kaşif',
+    description:
+      'Voiced 3D game for preschoolers: letters, lines, numbers, adding and subtracting. Playable in Turkish.',
+    liveUrl: 'https://www.aysenuryener.com.tr/oyun/minik-kasif.html',
+    buttonLabel: 'Play Now',
+    col1Image1: '/projects/minik-kasif-1.webp',
+    col1Image2: '/projects/minik-kasif-2.webp',
+    col2Image: '/projects/minik-kasif-3.webp',
+  },
+  {
+    group: 'Games',
+    name: 'Sayı Adaları',
+    description:
+      'A maths adventure for grades 5 to 8, solved island by island. Playable in Turkish.',
+    liveUrl: 'https://www.aysenuryener.com.tr/oyun/sayi-adalari.html',
+    buttonLabel: 'Play Now',
+    col1Image1: '/projects/sayi-adalari-1.webp',
+    col1Image2: '/projects/sayi-adalari-2.webp',
+    col2Image: '/projects/sayi-adalari-3.webp',
+    imageFocus: '74% 50%',
+  },
+  {
+    group: 'Games',
+    name: 'Düğüm',
+    description:
+      'A maths card game for middle school: find the link between numbers and weave your kilim. Playable in Turkish.',
+    liveUrl: 'https://www.aysenuryener.com.tr/oyun/dugum.html',
+    buttonLabel: 'Play Now',
+    col1Image1: '/projects/dugum-1.webp',
+    col1Image2: '/projects/dugum-2.webp',
+    col2Image: '/projects/dugum-3.webp',
   },
 ];
 
@@ -181,15 +261,17 @@ interface ImageSlotProps {
   name: string;
   className: string;
   style: React.CSSProperties;
+  focus?: string;
 }
 
-const ImageSlot = ({ src, alt, name, className, style }: ImageSlotProps) => (
+const ImageSlot = ({ src, alt, name, className, style, focus }: ImageSlotProps) => (
   <div className={className} style={style}>
     {src ? (
       <img
         src={src}
         alt={alt}
         className="h-full w-full object-cover"
+        style={focus ? { objectPosition: focus } : undefined}
         loading="lazy"
         draggable={false}
       />
@@ -221,7 +303,10 @@ const ProjectCard = ({ project, displayNumber, index, total }: ProjectCardProps)
     offset: ['start end', 'start start'],
   });
 
-  const targetScale = 1 - (total - 1 - index) * 0.03;
+  // Long groups use smaller steps so front cards stay large and later cards stay on screen
+  const steps = Math.max(total - 1, 1);
+  const targetScale = 1 - (total - 1 - index) * Math.min(0.03, 0.12 / steps);
+  const stackOffset = index * Math.min(28, 112 / steps);
   const scale = useTransform(scrollYProgress, [0, 1], [1, targetScale]);
 
   const toggleVideoMute = () => {
@@ -237,7 +322,7 @@ const ProjectCard = ({ project, displayNumber, index, total }: ProjectCardProps)
     <div
       ref={cardRef}
       className="sticky top-24 md:top-32 h-[85vh] w-full"
-      style={{ top: `${96 + index * 28}px` }}
+      style={{ top: `${96 + stackOffset}px` }}
     >
       <motion.article
         style={{ scale }}
@@ -271,11 +356,11 @@ const ProjectCard = ({ project, displayNumber, index, total }: ProjectCardProps)
 
           {project.liveUrl !== '#' ? (
             <div className="shrink-0 self-start sm:self-auto pt-1 sm:pt-2 md:pt-3 w-full sm:w-auto">
-              <LiveProjectButton href={project.liveUrl} className="w-full sm:w-auto" />
+              <LiveProjectButton label={project.buttonLabel} href={project.liveUrl} className="w-full sm:w-auto" />
             </div>
           ) : project.badge ? (
             <div className="shrink-0 self-start sm:self-auto pt-1 sm:pt-2 md:pt-3 w-full sm:w-auto">
-              <span className="inline-flex items-center justify-center rounded-full border-2 border-[#D7E2EA]/25 px-8 py-3 sm:px-10 sm:py-3.5 text-sm sm:text-base font-medium uppercase tracking-widest text-[#D7E2EA]/40 whitespace-nowrap w-full sm:w-auto">
+              <span className="inline-flex items-center justify-center rounded-full border-2 border-[#D7E2EA]/25 px-4 py-3 sm:px-10 sm:py-3.5 text-[0.65rem] sm:text-base text-center font-medium uppercase tracking-wide sm:tracking-widest text-[#D7E2EA]/40 sm:whitespace-nowrap w-full sm:w-auto">
                 {project.badge}
               </span>
             </div>
@@ -341,6 +426,7 @@ const ProjectCard = ({ project, displayNumber, index, total }: ProjectCardProps)
 
             <ImageSlot
               src={project.col2Image}
+              focus={project.imageFocus}
               alt={`${project.name} preview 3`}
               name={project.name}
               className="overflow-hidden rounded-[40px] sm:rounded-[50px] md:rounded-[60px] min-h-0"
@@ -370,6 +456,7 @@ const GroupHeading = ({ label }: { label: ProjectGroup }) => (
 const ProjectsSection = () => {
   const applications = PROJECTS.filter((p) => p.group === 'Applications');
   const websites = PROJECTS.filter((p) => p.group === 'Websites');
+  const games = PROJECTS.filter((p) => p.group === 'Games');
 
   return (
     <section
@@ -389,30 +476,43 @@ const ProjectsSection = () => {
         <GroupHeading label="Applications" />
         <div className="mb-16 sm:mb-20 md:mb-24">
           {applications.map((project) => {
-            const index = PROJECTS.indexOf(project);
             return (
               <ProjectCard
                 key={project.name}
                 project={project}
                 displayNumber={String(applications.indexOf(project) + 1).padStart(2, '0')}
-                index={index}
-                total={PROJECTS.length}
+                index={applications.indexOf(project)}
+                total={applications.length}
               />
             );
           })}
         </div>
 
         <GroupHeading label="Websites" />
-        <div>
+        <div className="mb-16 sm:mb-20 md:mb-24">
           {websites.map((project) => {
-            const index = PROJECTS.indexOf(project);
             return (
               <ProjectCard
                 key={project.name}
                 project={project}
                 displayNumber={String(websites.indexOf(project) + 1).padStart(2, '0')}
-                index={index}
-                total={PROJECTS.length}
+                index={websites.indexOf(project)}
+                total={websites.length}
+              />
+            );
+          })}
+        </div>
+
+        <GroupHeading label="Games" />
+        <div>
+          {games.map((project) => {
+            return (
+              <ProjectCard
+                key={project.name}
+                project={project}
+                displayNumber={String(games.indexOf(project) + 1).padStart(2, '0')}
+                index={games.indexOf(project)}
+                total={games.length}
               />
             );
           })}
