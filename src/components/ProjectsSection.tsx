@@ -151,6 +151,46 @@ const PROJECTS: ProjectData[] = [
   },
   {
     group: 'Websites',
+    name: 'Virtual Fitting Room',
+    description:
+      'A fitting room for fashion, modest wear, bag and jewellery stores that sits on the product page. Drag an item onto the person and compare before and after. Sample project, in Turkish.',
+    liveUrl: 'https://www.aysenuryener.com.tr/sanal-kabin/',
+    col1Image1: '/projects/sanal-kabin-1.webp',
+    col1Image2: '/projects/sanal-kabin-2.webp',
+    col2Image: '/projects/sanal-kabin-3.webp',
+  },
+  {
+    group: 'Websites',
+    name: 'Mavikıyı Hotel',
+    description:
+      'Walk-in hotel tour: turn the building, choose a room, step inside and see its balcony view, then check availability. Sample project, in Turkish.',
+    liveUrl: 'https://www.aysenuryener.com.tr/otel-turu/',
+    col1Image1: '/projects/mavikiyi-1.webp',
+    col1Image2: '/projects/mavikiyi-2.webp',
+    col2Image: '/projects/mavikiyi-3.webp',
+  },
+  {
+    group: 'Websites',
+    name: 'Bungalow Village',
+    description:
+      'Walk-in tour for a cabin village: four cabins, each with its own deck and view, and a breakfast terrace. Sample project, in Turkish.',
+    liveUrl: 'https://www.aysenuryener.com.tr/bungalov-turu/',
+    col1Image1: '/projects/bungalov-1.webp',
+    col1Image2: '/projects/bungalov-2.webp',
+    col2Image: '/projects/bungalov-3.webp',
+  },
+  {
+    group: 'Websites',
+    name: 'Kandil Sofra',
+    description:
+      'Walk-in restaurant tour: enter the dining room, sit at a table, see its view and book it. Sample project, in Turkish.',
+    liveUrl: 'https://www.aysenuryener.com.tr/restoran-turu/',
+    col1Image1: '/projects/kandil-1.webp',
+    col1Image2: '/projects/kandil-2.webp',
+    col2Image: '/projects/kandil-3.webp',
+  },
+  {
+    group: 'Websites',
     name: 'Dent',
     description:
       'Dental clinic website with a 3D tooth and implant you can turn by hand. Sample project.',
